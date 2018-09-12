@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "start": "node node_modules/react-native/local-cli/cli.js start",
+    "start": "node init && node node_modules/react-native/local-cli/cli.js start",
     "test": "jest",
     "postinstall": "rm -rf node_modules/react-native-router-flux/node_modules node_modules/react-native-router-flux/Example node_modules/react-native-router-flux/ReduxExample"
   },
@@ -18,7 +18,7 @@
     "react": "16.4.1",
     "react-native": "0.56.0",
     "react-native-router-flux": "file:..",
-    "react-navigation": "2.12.x",
+    "react-navigation": "2.13.x",
     "react-navigation-redux-helpers": "^2.0.5",
     "react-redux": "^5.0.5",
     "redux": "4.0.x"
